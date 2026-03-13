@@ -17,8 +17,8 @@ def get_requirmentss(file_path:str)-> List[str]:
 setup(
     name="mlproject",
     version="0.0.1",
-    author="niloy",
-    author_email="shahriaralam763@gmail.com",
+    author="mayesha ",
+    author_email="mayesha.zaman@gmail.com",
     packages=find_packages(),
     install_requires=get_requirmentss("requirments.txt")
 )
